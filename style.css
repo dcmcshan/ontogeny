@@ -1,0 +1,375 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --ink: #1a1612;
+  --parchment: #f8f5f0;
+  --warm: #f0ebe3;
+  --accent: #8b4513;
+  --accent-light: #a0522d;
+  --muted: #6b5e52;
+  --rule: #d4cdc4;
+  --gold: #c19a3e;
+  --serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+html {
+  font-size: 18px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--sans);
+  font-weight: 300;
+  color: var(--ink);
+  background: var(--parchment);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* Hero */
+
+.hero {
+  background: var(--ink);
+  color: var(--parchment);
+  padding: 6rem 2rem 5rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 80%, rgba(193, 154, 62, 0.12) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.hero-inner {
+  position: relative;
+}
+
+.institute {
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 1.5rem;
+}
+
+.hero h1 {
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: 3.5rem;
+  line-height: 1.15;
+  margin-bottom: 1rem;
+  letter-spacing: -0.01em;
+}
+
+.subtitle {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.35rem;
+  font-weight: 400;
+  color: rgba(248, 245, 240, 0.7);
+}
+
+/* Sections */
+
+.section {
+  padding: 5rem 0;
+}
+
+.section-alt {
+  background: var(--warm);
+}
+
+.section h2 {
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: 2.2rem;
+  margin-bottom: 1.5rem;
+  color: var(--ink);
+}
+
+.section p {
+  margin-bottom: 1.25rem;
+  max-width: 680px;
+}
+
+.section-intro {
+  margin-bottom: 3rem;
+}
+
+/* Blockquote */
+
+blockquote {
+  font-family: var(--serif);
+  font-size: 1.3rem;
+  font-style: italic;
+  border-left: 3px solid var(--gold);
+  padding: 1rem 0 1rem 1.5rem;
+  margin: 2rem 0;
+  color: var(--muted);
+  max-width: 600px;
+}
+
+blockquote cite {
+  display: block;
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  font-style: normal;
+  color: var(--muted);
+}
+
+/* Spiral Cards */
+
+.spirals {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+}
+
+.spiral-card {
+  background: var(--parchment);
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  padding: 2rem;
+}
+
+.section-alt .spiral-card {
+  background: #fff;
+}
+
+.spiral-label {
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 0.7rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 0.25rem;
+}
+
+.spiral-ages {
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: 1.4rem;
+  margin-bottom: 0.15rem;
+}
+
+.spiral-mode {
+  font-family: var(--serif);
+  font-style: italic;
+  color: var(--muted);
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.spiral-card p {
+  font-size: 0.9rem;
+  line-height: 1.65;
+  max-width: none;
+}
+
+/* Year Blocks */
+
+.year {
+  border-top: 1px solid var(--rule);
+  padding: 3rem 0;
+}
+
+.year:first-of-type {
+  border-top: none;
+}
+
+.year-header {
+  display: flex;
+  align-items: baseline;
+  gap: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.year-number {
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: 2.2rem;
+  color: var(--gold);
+  line-height: 1;
+  flex-shrink: 0;
+  min-width: 2.5rem;
+  text-align: center;
+}
+
+.year-header h3 {
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: 1.5rem;
+  line-height: 1.2;
+}
+
+.epoch {
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin-top: 0.2rem;
+  letter-spacing: 0.02em;
+}
+
+.year-question {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.1rem;
+  color: var(--accent);
+  margin-bottom: 2rem;
+  max-width: none;
+}
+
+.spiral-columns {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.spiral-columns h4 {
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 0.85rem;
+  margin-bottom: 0.75rem;
+  color: var(--ink);
+}
+
+.age-note {
+  font-weight: 300;
+  color: var(--muted);
+}
+
+.spiral-columns ul {
+  list-style: none;
+  padding: 0;
+}
+
+.spiral-columns li {
+  font-size: 0.85rem;
+  line-height: 1.55;
+  padding: 0.3rem 0 0.3rem 1rem;
+  position: relative;
+  color: var(--ink);
+}
+
+.spiral-columns li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.7rem;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--gold);
+}
+
+/* Principles */
+
+.principles-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.principle {
+  border-top: 2px solid var(--gold);
+  padding-top: 1.25rem;
+}
+
+.principle h3 {
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: 1.15rem;
+  margin-bottom: 0.5rem;
+}
+
+.principle p {
+  font-size: 0.9rem;
+  line-height: 1.65;
+  max-width: none;
+}
+
+/* Footer */
+
+footer {
+  border-top: 1px solid var(--rule);
+  padding: 3rem 0;
+  text-align: center;
+}
+
+.footer-text {
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.footer-text a {
+  color: var(--muted);
+  text-decoration: none;
+  border-bottom: 1px solid var(--rule);
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.footer-text a:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  html { font-size: 16px; }
+
+  .hero { padding: 4rem 1.5rem 3.5rem; }
+  .hero h1 { font-size: 2.4rem; }
+  .subtitle { font-size: 1.1rem; }
+
+  .section { padding: 3.5rem 0; }
+  .container { padding: 0 1.25rem; }
+
+  .spiral-columns {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .spiral-columns > div {
+    border-top: 1px solid var(--rule);
+    padding-top: 1rem;
+  }
+
+  .spiral-columns > div:first-child {
+    border-top: none;
+    padding-top: 0;
+  }
+
+  .year-header {
+    gap: 1rem;
+  }
+
+  .year-number {
+    font-size: 1.8rem;
+    min-width: 2rem;
+  }
+}
